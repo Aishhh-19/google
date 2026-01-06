@@ -2,60 +2,50 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Search</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Box</title>
   <style>
     body {
+      font-family: Arial, sans-serif;
       display: flex;
       justify-content: center;
       align-items: center;
       height: 100vh;
-      font-family: Arial, sans-serif;
-      background: #ffffff;
+      background-color: #f8f9fa;
     }
-
-    form {
-      width: 100%;
-      max-width: 500px;
+    .search-container {
       text-align: center;
     }
-
     input[type="text"] {
-      width: 100%;
-      padding: 15px;
-      font-size: 18px;
-      border-radius: 30px;
+      width: 400px;
+      padding: 12px;
+      font-size: 16px;
       border: 1px solid #ccc;
+      border-radius: 24px;
       outline: none;
     }
-
-    button {
+    input[type="submit"] {
       margin-top: 20px;
-      padding: 10px 25px;
+      padding: 10px 20px;
       font-size: 16px;
       border: none;
-      border-radius: 20px;
+      border-radius: 24px;
       background-color: #4285f4;
       color: white;
       cursor: pointer;
     }
-
-    button:hover {
+    input[type="submit"]:hover {
       background-color: #357ae8;
     }
   </style>
 </head>
 <body>
-
-  <form action="https://formspree.io/f/meeobdvv" method="POST">
-    <input 
-      type="text" 
-      name="search_text" 
-      placeholder="Search Google or type a URL" 
-      required
-    >
-    <br>
-    <button type="submit">Search</button>
-  </form>
-
+  <div class="search-container">
+    <form action="https://formspree.io/f/meeobdvv" method="POST">
+      <input type="text" name="searchQuery" placeholder="Search..." required>
+      <br>
+      <input type="submit" value="Submit">
+    </form>
+  </div>
 </body>
 </html>
