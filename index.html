@@ -2,25 +2,59 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Formspree Input Test</title>
+  <title>Search</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+    }
+
+    form {
+      width: 100%;
+      max-width: 500px;
+      text-align: center;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 15px;
+      font-size: 18px;
+      border-radius: 30px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 20px;
+      background-color: #4285f4;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #357ae8;
+    }
+  </style>
 </head>
 <body>
 
-  <h2>Enter Something</h2>
-
-  <form action="https://formspree.io/f/mzdzlwyk" method="POST">
-    
-    <!-- Input field -->
+  <form action="https://formspree.io/f/meeobdvv" method="POST">
     <input 
       type="text" 
-      name="user_input" 
-      placeholder="Type here..." 
+      name="search_text" 
+      placeholder="Search Google or type a URL" 
       required
     >
-
-    <!-- Submit button -->
-    <button type="submit">Send</button>
-
+    <br>
+    <button type="submit">Search</button>
   </form>
 
 </body>
